@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Listing</title>
+   
+</head>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:#927c83;
+    color: #333;
+    line-height: 1.6;
+}
+
+.product-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    display: flex;
+    gap: 30px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.product-img {
+    width: 50%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.product-details {
+    width: 50%;
+}
+
+.product-details h1 {
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.location {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #e91e63;
+    margin-bottom: 20px;
+}
+
+.description {
+    margin-bottom: 20px;
+}
+
+.amenities {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #e91e63;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #c2185b;
+}
+
+@media screen and (max-width: 768px) {
+    .product-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .product-img, .product-details {
+        width: 100%;
+    }
+}
+</style>
+<body>
+
+    <div class="product-container">
+        <img src="images/image9.jpg" alt="House Image" class="product-img">
+
+        <div class="product-details">
+            <h1>Luxury Family Home</h1>
+            <p class="location"> &#128205;PortHarcourt Rumuekini</p>
+            <p class="price">&#8358; 4,000,000</p>
+
+            <p class="description">
+                This beautiful 5-bedroom home offers spacious living, modern design,
+                and premium amenities for comfortable family living.
+            </p>
+
+            <h3>Amenities</h3>
+            <ul class="amenities">
+                <li>Swimming Pool</li>
+                <li>Golf Court</li>
+                <li>Parking Space</li>
+                <li>Swimming Pool</li>
+                <li>Fully Fitted Kitchen</li>
+            </ul>
+         
+
+           <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d993.9591267811529!2d7.04588849627652!3d4.798104774683191!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1069cd3bd2b509a5%3A0x190e3948177ed028!2sLivinchun%20supermarket!5e0!3m2!1sen!2sng!4v1755093260606!5m2!1sen!2sng"
+            width="100%" 
+            height="150" 
+            style="border:0; border-radius: 8px;"
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+         </iframe>
+            
+            <a href="hotdeals.html" class="btn">← Back to catalog</a>
+        </div>
+    </div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
